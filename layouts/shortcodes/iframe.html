@@ -1,0 +1,14 @@
+{{- $src := .Get "src" -}}
+{{- $title := .Get "title" | default "Contenu intégré" -}}
+{{- $width := .Get "width" | default "1140" -}}
+{{- $height := .Get "height" | default "640" -}}
+{{- $allowfullscreen := ne (.Get "allowfullscreen") "false" -}}
+<iframe
+  class="post-iframe"
+  src="{{ $src }}"
+  title="{{ $title }}"
+  style="aspect-ratio: {{ $width }} / {{ $height }};"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  {{ if $allowfullscreen }}allowfullscreen{{ end }}
+  frameborder="0"></iframe>

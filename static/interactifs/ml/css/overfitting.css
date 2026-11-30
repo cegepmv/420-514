@@ -1,0 +1,85 @@
+
+.ml-overfitting {
+  font-family: system-ui, sans-serif;
+  border: 1px solid #dbe3ea;
+  border-radius: 14px;
+  background: #fff;
+  color: #243446;
+  padding: 24px;
+  margin: 24px 0;
+  box-shadow: 0 4px 18px #142c4510;
+}
+
+.ml-overfitting h3 {
+  margin-top: 0;
+}
+
+.ml-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0;
+}
+
+.ml-controls label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.ml-controls select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c6d2dd;
+  border-radius: 8px;
+  background: #fff;
+  color: #243446;
+  font: inherit;
+}
+
+.ml-result {
+  padding: 18px;
+  border-radius: 10px;
+  background: #eef5fa;
+  border-left: 4px solid #3885b6;
+  margin-bottom: 16px;
+}
+
+.ml-result h4 {
+  margin: 0 0 8px;
+}
+
+.ml-result p {
+  margin: 0;
+}
+
+.ml-result[data-type="success"] {
+  background: #e9f7f0;
+  border-color: #168568;
+}
+
+.ml-result[data-type="warning"] {
+  background: #fff4e6;
+  border-color: #df8c29;
+}
+
+.ml-result[data-type="danger"] {
+  background: #fff0ef;
+  border-color: #d34e4e;
+}
+
+.ml-overfitting button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 0;
+  background: #247f8d;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .ml-controls {
+    grid-template-columns: 1fr;
+  }
+}

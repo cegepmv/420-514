@@ -10,3 +10,14 @@ main article video {
   margin: 1rem 0;
   border-radius: .5rem; /* optionnel, juste pour le style */
 }
+
+/* S'applique aux iframes intégrées (rapports Power BI, démos externes, etc.) */
+.post-iframe {
+  display: block;
+  width: 100%;      /* occupe toute la largeur dispo de la colonne */
+  max-width: 100%;  /* ne dépasse jamais la colonne */
+  height: auto;     /* la hauteur suit le ratio défini par le shortcode */
+  margin: 1rem 0;
+  border: 0;
+  border-radius: .5rem;
+}

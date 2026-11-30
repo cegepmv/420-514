@@ -1,0 +1,42 @@
+[
+  {
+    "id": "002",
+    "title": "Caractéristiques, cible et labels",
+    "gif": "fondations/ml-002-features-target-labels.gif",
+    "mp4": "fondations/ml-002-features-target-labels.mp4",
+    "poster": "fondations/ml-002-features-target-labels-poster.png",
+    "duration_seconds": 4.0
+  },
+  {
+    "id": "003",
+    "title": "Séparation entraînement, validation et test",
+    "gif": "fondations/ml-003-train-validation-test.gif",
+    "mp4": "fondations/ml-003-train-validation-test.mp4",
+    "poster": "fondations/ml-003-train-validation-test-poster.png",
+    "duration_seconds": 4.0
+  },
+  {
+    "id": "005",
+    "title": "Apprentissage supervisé",
+    "gif": "fondations/ml-005-apprentissage-supervise.gif",
+    "mp4": "fondations/ml-005-apprentissage-supervise.mp4",
+    "poster": "fondations/ml-005-apprentissage-supervise-poster.png",
+    "duration_seconds": 4.0
+  },
+  {
+    "id": "006",
+    "title": "Apprentissage non supervisé",
+    "gif": "fondations/ml-006-apprentissage-non-supervise.gif",
+    "mp4": "fondations/ml-006-apprentissage-non-supervise.mp4",
+    "poster": "fondations/ml-006-apprentissage-non-supervise-poster.png",
+    "duration_seconds": 4.0
+  },
+  {
+    "id": "004",
+    "title": "Pipeline de Machine Learning",
+    "gif": "fondations/ml-004-pipeline-ml.gif",
+    "mp4": "fondations/ml-004-pipeline-ml.mp4",
+    "poster": "fondations/ml-004-pipeline-ml-poster.png",
+    "duration_seconds": 4.0
+  }
+]

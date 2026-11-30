@@ -1,0 +1,42 @@
+
+{{- $css := "interactifs/ml/css/overfitting.css" -}}
+{{- $js := "interactifs/ml/js/overfitting.js" -}}
+
+<link rel="stylesheet" href="{{ $css | relURL }}">
+
+<section class="ml-overfitting" aria-label="Simulation de surapprentissage">
+  <h3>Diagnostiquer un modèle</h3>
+  <p>
+    Modifier les performances observées pour
+    identifier le comportement du modèle.
+  </p>
+
+  <div class="ml-controls">
+    <label>
+      Performance d'entraînement
+      <select data-train>
+        <option value="good">Bonne</option>
+        <option value="bad">Faible</option>
+      </select>
+    </label>
+
+    <label>
+      Performance de test
+      <select data-test>
+        <option value="good">Bonne</option>
+        <option value="bad">Faible</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="ml-result" aria-live="polite">
+    <h4 data-diagnosis></h4>
+    <p data-explanation></p>
+  </div>
+
+  <button type="button" data-reset>
+    Réinitialiser
+  </button>
+</section>
+
+<script src="{{ $js | relURL }}" defer></script>

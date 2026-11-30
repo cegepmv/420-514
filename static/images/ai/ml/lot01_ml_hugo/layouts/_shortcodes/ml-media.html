@@ -1,0 +1,14 @@
+{{- $src := .Get "src" -}}
+{{- $title := .Get "title" | default "Animation de Machine Learning" -}}
+{{- $ext := path.Ext $src | lower -}}
+<figure class="ml-media" style="max-width:960px;margin:1.5rem auto;">
+{{- if eq $ext ".mp4" }}
+  <video controls playsinline preload="metadata" style="width:100%;height:auto;border-radius:12px;" aria-label="{{ $title }}">
+    <source src="{{ $src | relURL }}" type="video/mp4">
+    Votre navigateur ne prend pas en charge cette vidéo.
+  </video>
+{{- else }}
+  <img src="{{ $src | relURL }}" alt="{{ $title }}" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+{{- end }}
+<figcaption style="font-size:.9rem;color:#667488;margin-top:.5rem;text-align:center;">{{ $title }}</figcaption>
+</figure>
